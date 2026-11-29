@@ -16,6 +16,7 @@ dependencies = [
     "alembic",
     "email-validator",
     "bcrypt",
+    "pyjwt",
 ]
 
 [project.optional-dependencies]
