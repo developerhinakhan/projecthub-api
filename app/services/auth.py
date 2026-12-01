@@ -10,6 +10,10 @@ class EmailAlreadyRegisteredError(Exception):
     pass
 
 
+class InvalidCredentialsError(Exception):
+    pass
+
+
 def register_user(db: Session, data: UserCreate) -> User:
     email = data.email.lower()
     existing = auth_repo.get_user_by_email(db, email)
